@@ -1,0 +1,14 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+*.apk
+*.aab
+*.hprof
+.cxx/
+.externalNativeBuild/
+*.keystore
+!gradle/wrapper/gradle-wrapper.jar
